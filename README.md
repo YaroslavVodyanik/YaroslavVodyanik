@@ -1,12 +1,12 @@
 # Hi, I'm Yaroslav
 
-Junior Python Backend Developer focused on building practical web applications with Django, FastAPI, Docker, PostgreSQL and REST APIs.
+Junior Python Backend Developer. I build learning and portfolio projects with Django, FastAPI, REST APIs, Docker and databases.
 
-I like backend development because it connects product logic, data, APIs and deployment into one working system. My portfolio projects show API design, Docker setup, environment configuration, database work and clear project documentation.
+I am growing as a backend developer and use GitHub to show practical projects: APIs, Docker setup, environment configuration, database models, external services and clear launch instructions.
 
 ## Tech Stack
 
-- Python
+- Python, OOP, virtual environments
 - Django, Django REST Framework
 - FastAPI
 - PostgreSQL, SQLite
@@ -20,28 +20,29 @@ I like backend development because it connects product logic, data, APIs and dep
 
 ### Corporate Microblog API
 
-FastAPI backend for a corporate microblog with PostgreSQL, Docker Compose, Nginx, image upload, likes, follows, Swagger documentation and tests.
+Portfolio backend project based on a Python advanced diploma task. It includes FastAPI, PostgreSQL, Docker Compose, Nginx, image upload, likes, follows, Swagger documentation and tests.
 
 Repository: https://github.com/YaroslavVodyanik/python_advanced_diploma
 
 ### Django Shop Deployment
 
-Django shop/blog application prepared for Docker deployment. Includes catalog, orders, authentication, admin panel, image upload, REST API and environment-based settings.
+Django shop and blog project prepared for a portfolio. It includes catalog pages, orders, authentication, admin panel, image upload, REST API and Docker Compose launch.
 
 Repository: https://github.com/YaroslavVodyanik/django-shop-deployment
 
 ### Telegram Movie Bot
 
-Telegram bot for searching movies and getting selections by rating or budget. Uses external movie API, environment variables and command handlers.
+Telegram bot for movie search and movie selections by rating or budget. It uses Telegram Bot API, an external movie API, environment variables and command handlers.
 
 Repository: https://github.com/YaroslavVodyanik/python_basic_diploma
 
-## What I Am Working On
+## What I Am Improving
 
-- improving backend project structure;
-- learning production deployment practices;
-- writing clearer documentation and tests;
-- building portfolio projects with real launch instructions.
+- backend project structure;
+- Docker and deployment basics;
+- tests and code quality;
+- README files with clear setup steps;
+- practical API projects for junior backend roles.
 
 ## Contacts
 
