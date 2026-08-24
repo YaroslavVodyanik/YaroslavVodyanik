@@ -1,8 +1,8 @@
 # Hi, I'm Yaroslav
 
-Junior Python Backend Developer. I build learning and portfolio projects with Django, FastAPI, REST APIs, Docker and databases.
+Junior Python Backend Developer. I am learning backend development with Python, Django, FastAPI, REST APIs, Docker and databases.
 
-I am growing as a backend developer and use GitHub to show practical projects: APIs, Docker setup, environment configuration, database models, external services and clear launch instructions.
+I use GitHub to keep my course projects in order, improve their documentation and show what I have already practiced: API development, Docker setup, environment configuration, database models, external services and clear launch instructions.
 
 ## Tech Stack
 
